@@ -1,10 +1,10 @@
-TRISTAN SURAJBALI — HARDWARE PORTFOLIO (v2)
+TRISTAN SURAJBALI — HARDWARE PORTFOLIO
 
 Open index.html in a browser to preview the site locally.
 
 FILES
 - index.html      Home page
-- pdc.html        PDC Rev B case study
+- pdc.html        PDC Rev C case study
 - lighting.html   Lighting board debugging case study
 - fan.html        Temperature-Controlled Fan case study (photos pending — see below)
 - styles.css      All styling (single stylesheet, CSS variables at the top)
@@ -20,27 +20,23 @@ internet connection is needed for them to render as intended; otherwise the
 page falls back gracefully to system fonts.
 
 BEFORE PUBLISHING
-1. Add your resume PDF as `resume.pdf` in this folder (the Resume buttons on
-   both the homepage and footer already link to it — it will 404 until you
-   add the file). Alternatively, point that link at a hosted PDF elsewhere.
+1. The homepage and footer link to the included resume.pdf.
 2. LinkedIn is already wired up to https://www.linkedin.com/in/tristan-surajbali/
    Contact email is tsurajbali@wisc.edu everywhere (swap it if you'd rather
    use a personal address).
 3. GitHub isn't currently linked anywhere — say the word if you want a
    GitHub button added (e.g. in the nav or footer).
-4. I cropped assets/pdc-3d.jpeg to remove a phone-browser status bar/UI
-   chrome that was visible in the original screenshot. If you have a cleaner
-   export of that 3D view directly from Altium (File > Export > Image, or a
-   screenshot without the browser frame), swap it in for a sharper result.
-5. fan.html uses dashed "PENDING" placeholder boxes instead of real images
-   for the Temperature-Controlled Fan project (block diagram, PCB layout,
-   assembled board, bench bring-up, scope capture — 5 placeholders total).
-   Once you have those images, drop them in assets/ and replace each
-   `<div class="pd-figure pending">...</div>` block with a normal
-   `<div class="pd-figure"><img data-zoom src="assets/your-file.jpg" alt="..."/>
-   <div class="pd-caption">...</div></div>`, matching the pattern used on
-   pdc.html and lighting.html. The homepage's third project tile
-   (`.pt-media.pending` in index.html) needs the same treatment.
+4. The PDC page uses Rev C renders and diagrams from the design reviews.
+5. fan.html now shows your real Logic and Power schematic sheets (full
+   sheets plus focused crops for each subsystem — input protection, buck/LDO
+   regulation, I2C temp sensing, MOSFET drive, and SWD/debug). What's still
+   pending is physical: PCB layout, assembled board photos, bench bring-up
+   photos, and an oscilloscope capture (FIG. 09–12), shown as dashed
+   "PENDING" placeholders. Once you have those, drop them in assets/ and
+   replace each `<div class="pd-figure pending">...</div>` block with a
+   normal `<div class="pd-figure"><img data-zoom src="assets/your-file.jpg"
+   alt="..."/><div class="pd-caption">...</div></div>`, matching the pattern
+   used everywhere else on that page.
 6. Confirm Badger Solar Racing is fine with the schematic/layout images
    being public, and double check the FSGP 2026 / ASC stats are worded the
    way your team would want them represented publicly.

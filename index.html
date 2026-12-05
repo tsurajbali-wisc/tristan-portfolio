@@ -35,7 +35,7 @@
           <p class="hero-lede">Electrical engineering student focused on hardware design, PCB development, power electronics, and hands-on system integration.</p>
           <div class="actions">
             <a class="btn primary" href="#projects">View projects</a>
-            <a class="btn" href="Tristan Surajbali.pdf">Resume</a>
+            <a class="btn" href="resume.pdf">Resume</a>
             <a class="btn" href="https://www.linkedin.com/in/tristan-surajbali/" target="_blank" rel="noopener">LinkedIn</a>
             <a class="btn accent" href="mailto:tsurajbali@wisc.edu">Email</a>
           </div>
@@ -59,8 +59,10 @@
         </div>
       </div>
       <div class="tb-cell">
-        <div class="tb-label">Seeking</div>
-        <div class="tb-value">Hardware / power electronics internships</div>
+        <div class="tb-label">Upcoming</div>
+        <div class="tb-value">Hardware Debug Engineering Co-op, X-ES
+          <span class="tb-sub">Spring/Summer 2027</span>
+        </div>
       </div>
       <div class="tb-cell">
         <div class="tb-label">Contact</div>
@@ -77,20 +79,20 @@
             <div class="section-num mono">01 &mdash; FEATURED WORK</div>
             <h2 style="margin-top:8px;">Badger Solar Racing</h2>
           </div>
-          <p>Design and debugging work on the low-voltage electrical system, with an emphasis on what I personally owned versus what I inherited and validated.</p>
+          <p>Hardware design and debugging for Badger Solar Racing, plus a personal PCB project.</p>
         </div>
 
         <div class="project-list">
           <a class="project-tile" href="pdc.html">
-            <div class="pt-media"><img src="assets/pdc-hand.jpeg" alt="PDC Rev B assembled PCB held in hand" /></div>
+            <div class="pt-media pt-media-captioned"><img src="assets/pdc-rev-c-render.png" alt="Altium 3D render of the PDC Rev C board" /><span class="pt-photo-label">Rev C · Altium 3D render</span></div>
             <div class="pt-body">
               <div class="pt-sheet">SHEET 01 &mdash; POWER DISTRIBUTION &amp; CONTROL</div>
-              <h3>PDC Rev B</h3>
-              <p>Redesigned the 12&nbsp;V&rarr;5&nbsp;V power conversion, current telemetry, and input protection on Badger Solar Racing's low-voltage control board, and took it through bench, lab, and in-car validation.</p>
+              <h3>PDC Rev C</h3>
+              <p>I owned the complete hardware redesign of Badger Solar Racing's low-voltage control board, integrating an onboard STM32, updating power and vehicle interfaces, and cutting PCB area by about 21%.</p>
               <div class="pt-tags">
                 <span class="chip">Altium Designer</span>
                 <span class="chip">Buck Converter</span>
-                <span class="chip">Current Sense</span>
+                <span class="chip">STM32</span>
                 <span class="chip">CAN</span>
               </div>
             </div>
@@ -143,11 +145,9 @@
         <div class="spec-table">
           <div class="spec-head"><span>Parameter</span><span>Value</span></div>
           <div class="spec-row"><span class="param">Lighting boards tested and repaired</span><span class="val">7</span></div>
-          <div class="spec-row"><span class="param">PDC buck stage redesigned</span><span class="val">12&nbsp;V &rarr; 5&nbsp;V</span></div>
           <div class="spec-row"><span class="param">Distance completed at FSGP 2026</span><span class="val">200+ mi, zero LV failures</span></div>
           <div class="spec-row"><span class="param">SOV class finish, FSGP 2026</span><span class="val">16th of 36</span></div>
           <div class="spec-row"><span class="param">ASC qualification</span><span class="val">1st in team history</span></div>
-          <div class="spec-row"><span class="param">PDC buck-stage footprint reduction</span><span class="val">~60%</span></div>
         </div>
       </div>
     </section>
@@ -157,9 +157,9 @@
         <div class="section-head">
           <div>
             <div class="section-num mono">03 &mdash; EXPERIENCE</div>
-            <h2 style="margin-top:8px;">Where I've worked</h2>
+            <h2 style="margin-top:8px;">Engineering experience</h2>
           </div>
-          <p>Racecar electronics and renewable-energy field operations.</p>
+          
         </div>
 
         <div class="rev-log">
@@ -167,17 +167,27 @@
 
           <div class="rev-row">
             <div>
+              <div class="rev-tag">C</div>
+              <span class="rev-when">Spring/Summer 2027</span>
+            </div>
+            <div>
+              <h3>Hardware Debug Engineering Co-op &mdash; Extreme Engineering Solutions (X-ES)</h3>
+              <div class="rev-org">Incoming &middot; Verona, WI</div>
+              <p>Joining the Hardware Debug team, which supports the development and validation of ruggedized embedded computing systems.</p>
+            </div>
+          </div>
+
+          <div class="rev-row">
+            <div>
               <div class="rev-tag">B</div>
-              <span class="rev-when">Feb. 2026 &ndash; present</span>
+              <span class="rev-when">Feb 2026 &ndash; present</span>
             </div>
             <div>
               <h3>Low Voltage Project Lead &mdash; Badger Solar Racing</h3>
               <div class="rev-org">Student engineering team, UW&ndash;Madison</div>
               <ul>
                 <li>Lead technical development of the low-voltage system: primary point of contact for design decisions, debugging, and mentoring members through PCB development, testing, and integration</li>
-                <li>Revised the PDC schematic and PCB in Altium &mdash; regulated power distribution, CAN communication, current/voltage telemetry, circuit protection, and motor-controller interfaces</li>
-                <li>Ran component trade studies to select a 3&nbsp;A synchronous buck converter, cutting the power stage's footprint ~60% and reclaiming board space for telemetry and input protection</li>
-                <li>Simulated and validated voltage-regulation circuitry in Spice, evaluating MOSFET alternatives before PCB implementation and bench testing</li>
+                <li>Owned the PDC Rev C schematic and PCB layout in Altium, integrating an onboard STM32, redesigning power and vehicle interfaces, and reducing board area by about 21%</li>
                 <li>Resolved CAN and lighting faults using fault-tree analysis and DMM continuity/impedance measurements &mdash; 200+ competition miles with zero LV failures and the team's first ASC qualification</li>
               </ul>
             </div>

@@ -182,6 +182,16 @@ h1, h2, h3 {
 .project-tile:nth-child(even) .pt-media { order: 2; }
 .pt-media { overflow: hidden; background: #0c0c0d; }
 .pt-media img { width: 100%; height: 100%; object-fit: cover; min-height: 280px; transition: transform .6s ease; }
+.pt-media-captioned { position: relative; }
+.pt-photo-label {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  padding: 5px 8px;
+  background: #0c0c0d;
+  color: #fff;
+  font-size: 12px;
+}
 .project-tile:hover .pt-media img { transform: scale(1.03); }
 .pt-body { padding: 38px 40px; display: flex; flex-direction: column; justify-content: center; }
 .pt-sheet { font-family: "IBM Plex Mono", monospace; font-size: 11.5px; color: var(--accent-ink); letter-spacing: 0.06em; margin-bottom: 12px; }
@@ -448,3 +458,6 @@ h1, h2, h3 {
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
 }
+
+.pt-media-captioned { background: #f4f1ea; }
+.pt-media-captioned img { object-fit: contain; padding: 14px 14px 40px; }
